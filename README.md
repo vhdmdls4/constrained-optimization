@@ -29,31 +29,32 @@ Todos os experimentos foram implementados em **Python**, utilizando como base o 
 
 ## 📁 Estrutura do Repositório
 
+```text
 constrained-optimization/
 │
 ├── relatorio/
-│ ├── tc2_relatorio.pdf # Relatório final em PDF
-│ ├── tc2_relatorio.tex # Arquivo LaTeX
-│ └── figuras/ # Imagens usadas no relatório
-│ ├── q1_convergencia_metodos.png
-│ └── q2_convergencia_metodos.png
+│   ├── tc2_relatorio.pdf        # Relatório final em PDF
+│   ├── tc2_relatorio.tex        # Arquivo LaTeX
+│   └── figuras/                 # Imagens usadas no relatório
+│       ├── q1_convergencia_metodos.png
+│       └── q2_convergencia_metodos.png
 │
 ├── resultados/
-│ ├── q1/ # Resultados numéricos adicionais da Q1
-│ └── q2/ # Resultados numéricos adicionais da Q2
+│   ├── q1/                      # Resultados numéricos adicionais da Q1
+│   └── q2/                      # Resultados numéricos adicionais da Q2
 │
 ├── src/
-│ ├── otimo.py # Biblioteca fornecida pelo professor
-│ ├── documentacao.md # Documentação do otimo.py (fornecida pelo professor)
-│ ├── exemplo.py # Exemplo de uso (fornecido pelo professor)
-│ └── problemas/
-│ ├── q1_trelica.py # Implementação da Questão 1
-│ └── q2_despacho.py # Implementação da Questão 2
+│   ├── otimo.py                 # Biblioteca fornecida pelo professor
+│   ├── documentacao.md          # Documentação do otimo.py (fornecida pelo professor)
+│   ├── exemplo.py               # Exemplo de uso (fornecido pelo professor)
+│   └── problemas/
+│       ├── q1_trelica.py        # Implementação da Questão 1
+│       └── q2_despacho.py       # Implementação da Questão 2
 │
-├── entregas/ # Arquivos finais prontos para submissão
+├── entregas/                    # Arquivos finais prontos para submissão
 │
-└── README.md # Este arquivo
-
+└── README.md                    # Este arquivo
+```
 ---
 
 ## 🧮 Métodos de Otimização Utilizados
@@ -113,16 +114,38 @@ Esses arquivos **não foram alterados**, exceto pela importação nos scripts de
 
 ## ▶️ Como Executar
 
-Dentro da pasta `src/problemas/`, execute:
+### 1. Pré-requisitos
 
-### Questão 1:
+- **Python +3.x** (recomendado Python 3.x recente)
+- `pip` instalado e funcionando
+
+### 2. Clonar o repositório
+
 ```bash
-python q1_trelica.py
+git clone https://github.com/vhdmdls4/constrained-optimization.git
+cd constrained-optimization
 ```
 
-### Questão 2:
+### 3. Criar um ambiente virtual (opcional, mas recomendado)
+
 ```bash
-python q2_despacho.py
+python -m venv venv
+source venv/bin/activate  # No Windows use `venv\Scripts\activate`
+```
+
+### 4. Instalar dependências
+```bash
+pip install matplotlib numpy
+```
+
+### 5. Executar os scripts
+Para a **Questão 1** (Treliça de Três Barras):
+```bash
+python src/problemas/q1_trelica.py
+```
+Para a **Questão 2** (Despacho Econômico com Perdas):
+```bash
+python src/problemas/q2_despacho.py
 ```
 
 ---
