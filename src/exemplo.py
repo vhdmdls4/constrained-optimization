@@ -1,5 +1,5 @@
 import numpy as np
-from otimo import PenalidadeExterior, GradienteConjugado, SecaoAurea
+from problemas.otimo import PenalidadeExterior, GradienteConjugado, SecaoAurea
 
 # Problema: min f(x) = x₁² + x₂²
 #          s.a. x₁ + x₂ ≥ 1
